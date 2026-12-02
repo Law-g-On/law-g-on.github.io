@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src &#x27;self&#x27; data:; connect-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; object-src &#x27;none&#x27;; upgrade-insecure-requests">
+<title>지면을 찾을 수 없습니다 — Law-g-On</title>
+<link rel="canonical" href="https://law-g-on.github.io/404.html">
+<meta property="og:title" content="지면을 찾을 수 없습니다 — Law-g-On">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://law-g-on.github.io/404.html">
+<meta property="og:site_name" content="Law-g-On">
+<style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+@font-face {
+  font-family: 'ChosunIlboMyungjo';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/Chosunilbo_myungjo.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ChosunKm';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunKm.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --paper: #fcfcfa;
+  --paper-translucent: rgba(252, 252, 250, 0.92);
+  --ink: #191918;
+  --muted: #666560;
+  --faint: #9c9a94;
+  --ember: #d47100;
+  --em-underline: rgba(25, 25, 24, 0.28);
+  --link-underline: rgba(25, 25, 24, 0.42);
+  --banner-bg: rgba(25, 25, 24, 0.035);
+  --line: rgba(25, 25, 24, 0.09);
+  --font-serif: 'ChosunIlboMyungjo', 'AppleMyungjo', Georgia, serif;
+  --font-bold: 'ChosunKm', 'ChosunIlboMyungjo', Georgia, serif;
+  --font-latin: 'Cormorant Garamond', Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141413;
+    --paper-translucent: rgba(20, 20, 19, 0.92);
+    --ink: #eae9e4;
+    --muted: #96948e;
+    --faint: #62605b;
+    --ember: rgb(255, 147, 0);
+    --em-underline: rgba(234, 233, 228, 0.28);
+    --link-underline: rgba(234, 233, 228, 0.45);
+    --banner-bg: rgba(234, 233, 228, 0.05);
+    --line: rgba(234, 233, 228, 0.1);
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-numeric: tabular-nums;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  line-height: 2.04;
+  letter-spacing: -0.014em;
+  word-spacing: -0.02em;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  line-break: strict;
+  padding: 64px 26px 96px;
+}
+.page { max-width: 800px; margin: 0 auto; }
+
+/* 제호 및 유일한 유채색 등불 'O' 단 한 점 */
+.brand {
+  font-family: var(--font-latin);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand-dot {
+  color: var(--ember);
+}
+
+/* 서재 도록형 2단 그리드 (좌측 플로팅 기둥 + 우측 순백 원고 지면) */
+.monograph-grid {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 580px);
+  gap: 52px;
+  align-items: start;
+}
+.reading-rail {
+  grid-column: 1;
+  grid-row: 1;
+  position: sticky;
+  top: 48px;
+}
+.monograph-main {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.side-brand {
+  margin-bottom: 38px;
+}
+.side-brand .brand {
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.side-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.77rem;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.side-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+.side-nav a:hover { color: var(--ember); }
+.side-sep { color: var(--faint); font-size: 0.72rem; }
+
+/* 모바일 전용 상단 마스트헤드 및 고정 진행 갈피 */
+.mobile-masthead {
+  display: none;
+  justify-content: space-between;
+  align-items: baseline;
+  max-width: 580px;
+  margin: 0 auto 38px;
+}
+.mobile-nav {
+  display: flex;
+  gap: 15px;
+  font-size: 0.82rem;
+}
+.mobile-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+.mobile-nav a:hover { color: var(--ember); }
+.mobile-reading-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background: var(--paper-translucent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  display: none;
+}
+.mobile-bar-inner {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 7px 20px 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.76rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.mobile-sec-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mobile-progress-track {
+  height: 1.5px;
+  width: 100%;
+  background: transparent;
+}
+.mobile-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--ink);
+  transition: width 0.12s linear;
+}
+
+@media (max-width: 780px) {
+  body { padding: 48px 20px 80px; }
+  .mobile-masthead { display: flex; }
+  .monograph-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+  .reading-rail { display: none; }
+  .monograph-main { grid-column: 1; }
+  .mobile-reading-bar { display: block; }
+}
+
+/* 목록 지면 */
+.intro {
+  font-size: 0.94rem;
+  color: var(--muted);
+  margin-bottom: 40px;
+  line-height: 1.88;
+}
+.log-list { list-style: none; border-top: 1px solid var(--line); }
+.log-item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.log-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.log-title {
+  font-family: var(--font-bold);
+  font-size: 1.08rem;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.56;
+  word-break: keep-all;
+  transition: color 0.18s ease;
+}
+.log-title:hover { color: var(--ember); }
+.log-state { font-size: 0.82rem; color: var(--muted); white-space: nowrap; letter-spacing: 0.01em; }
+.log-sub { font-size: 0.8rem; color: var(--faint); letter-spacing: 0; }
+
+/* 원고 지면 상단 인라인 헤더 */
+.inline-header {
+  margin-bottom: 48px;
+}
+.article-title {
+  font-family: var(--font-bold);
+  font-size: 1.76rem;
+  line-height: 1.44;
+  letter-spacing: -0.025em;
+  font-weight: normal;
+  word-break: keep-all;
+  margin-bottom: 14px;
+}
+@media (max-width: 780px) {
+  .article-title { font-size: 1.52rem; }
+}
+.inline-edition {
+  font-size: 0.81rem;
+  color: var(--muted);
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.inline-edition::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 1.5px;
+  background: var(--ink);
+}
+
+.snapshot-banner {
+  background: var(--banner-bg);
+  border-left: 2px solid var(--ink);
+  padding: 12px 16px;
+  margin-bottom: 36px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.78;
+}
+.snapshot-banner a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 4px;
+}
+.snapshot-banner a:hover { color: var(--ember); }
+
+/* 본문 조판 (무채색 먹빛 전용) */
+.article-body {
+  font-size: 1.03rem;
+}
+.article-body h2, .article-body h3 {
+  font-family: var(--font-bold);
+  font-size: 1.14rem;
+  font-weight: normal;
+  letter-spacing: -0.018em;
+  word-break: keep-all;
+  margin: 48px 0 15px;
+  line-height: 1.55;
+  scroll-margin-top: 48px;
+}
+.article-body h2:first-child, .article-body h3:first-child { margin-top: 0; }
+.article-body p {
+  margin-bottom: 0.64em;
+  text-indent: 1em;
+  text-align: justify;
+  text-justify: inter-character;
+}
+.article-body h2 + p,
+.article-body h3 + p,
+.article-body figure + p {
+  text-indent: 0;
+}
+.article-body.legal-clauses p {
+  text-indent: 0;
+  margin-bottom: 0.88em;
+}
+.en-division {
+  margin-top: 60px;
+  padding-top: 42px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-latin);
+  font-size: 1.11rem;
+  line-height: 1.82;
+  letter-spacing: 0.004em;
+}
+.en-division .en-heading {
+  font-family: var(--font-latin);
+  font-size: 1.32rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 0.01em;
+}
+.en-division h3 {
+  font-family: var(--font-latin);
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 30px 0 8px;
+  letter-spacing: 0.006em;
+}
+.en-division p {
+  text-indent: 0;
+  text-align: left;
+  margin-bottom: 0.9em;
+  color: var(--ink);
+}
+.article-plate {
+  margin: 4px 0 32px;
+}
+.article-plate img, .article-plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.article-plate figcaption {
+  margin-top: 9px;
+  font-size: 0.79rem;
+  color: var(--muted);
+  line-height: 1.6;
+  text-align: left;
+}
+.article-body a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 4px;
+  transition: color 0.18s ease;
+}
+.article-body a:hover {
+  color: var(--ember);
+}
+.article-body .q-open { margin-left: -0.28em; }
+.article-body .q-close { margin-right: -0.28em; }
+.article-body .mid-dot { margin: 0 -0.18em; }
+.article-body .em-line {
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--em-underline);
+  text-underline-offset: 5px;
+}
+
+/* 좌측 플로팅 위치 갈피 (순먹빛 농담) */
+.rail-meta {
+  font-size: 0.73rem;
+  color: var(--faint);
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+.rail-toc {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.rail-item {
+  position: relative;
+  padding-left: 14px;
+}
+.rail-item::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.74rem;
+  color: transparent;
+  transition: color 0.2s ease;
+}
+.rail-item.active::before {
+  color: var(--ink);
+}
+.rail-link {
+  display: block;
+  font-size: 0.79rem;
+  line-height: 1.5;
+  color: var(--faint);
+  text-decoration: none;
+  word-break: keep-all;
+  transition: color 0.2s ease;
+}
+.rail-link:hover { color: var(--muted); }
+.rail-item.passed .rail-link { color: var(--muted); }
+.rail-item.active .rail-link {
+  color: var(--ink);
+  font-family: var(--font-bold);
+}
+.rail-progress-wrap {
+  margin-top: 24px;
+  width: 72px;
+}
+.rail-progress-meta {
+  font-family: var(--font-latin);
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+.rail-progress-track {
+  width: 100%;
+  height: 1.5px;
+  background: var(--line);
+}
+.rail-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--ink);
+  transition: width 0.15s linear;
+}
+
+/* 하단 판본 기록 및 콜로폰 */
+.revision-box {
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.revision-box-title {
+  font-family: var(--font-bold);
+  color: var(--ink);
+  font-size: 0.84rem;
+  margin-bottom: 8px;
+}
+.revision-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.revision-list a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 4px;
+}
+.revision-list a:hover { color: var(--ember); }
+
+.colophon {
+  margin-top: 64px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.revision-box + .colophon {
+  margin-top: 28px;
+}
+.colophon-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+.colophon-rights {
+  font-size: 0.77rem;
+  line-height: 1.78;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.colophon a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+.colophon-rights a, .colophon-policy-link {
+  color: var(--ink) !important;
+  text-decoration: underline !important;
+  text-decoration-style: dotted !important;
+  text-decoration-color: var(--link-underline) !important;
+  text-underline-offset: 4px !important;
+}
+.colophon a:hover, .colophon-rights a:hover { color: var(--ember) !important; }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <header class="mobile-masthead">
+    <a class="brand" href="/">Law-g-<span class="brand-dot">O</span>n</a>
+    <nav class="mobile-nav"><a href="/">목록</a><a href="/license/">정책</a><a href="https://www.youtube.com/@Law-g-On" target="_blank" rel="noopener noreferrer">YouTube</a></nav>
+  </header>
+  <div class="monograph-grid">
+    <aside class="reading-rail" aria-label="서재 갈피">
+      <div class="side-brand">
+  <a class="brand" href="/">Law-g-<span class="brand-dot">O</span>n</a>
+  <nav class="side-nav"><a href="/">목록</a><span class="side-sep">·</span><a href="/license/">정책</a><span class="side-sep">·</span><a href="https://www.youtube.com/@Law-g-On" target="_blank" rel="noopener noreferrer">YouTube</a></nav>
+</div>
+      
+    </aside>
+    <main class="monograph-main">
+      <p class="intro">찾으시는 지면이 없거나 이동되었습니다.</p>
+<footer class="colophon">
+  <div class="colophon-top">
+    <a class="colophon-policy-link" href="/">목록으로 돌아가기</a>
+    <a href="https://www.youtube.com/@Law-g-On" target="_blank" rel="noopener noreferrer">YouTube @Law-g-On</a>
+  </div>
+</footer>
+    </main>
+  </div>
+</div>
+
+
+</body>
+</html>
